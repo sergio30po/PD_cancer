@@ -1,0 +1,10 @@
+# Datos por participante o por centro: no se publican
+centros.csv
+resultados_tesis/tablas/S1_registros_reordenados.csv
+resultados_tesis/tablas/S7_resumen_por_centro.csv
+resultados_tesis/tablas/S8_controles_excluidos.csv
+
+.Rproj.user
+.Rhistory
+.RData
+desktop.ini

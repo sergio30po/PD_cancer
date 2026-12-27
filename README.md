@@ -13,3 +13,22 @@ This folder contains a series of R scripts used for data processing, analysis, a
 **[05_Regression models.R](./05_Regression%20models.R)**: Implements various regression models to assess associations between genetic and clinical variables.  
 
 These scripts are intended to provide a reproducible workflow for analysing demographic and genetic data relevant to the research.
+
+## Thesis analysis (branch `tesis`)
+
+This branch adds the analysis of the doctoral thesis. The `main` branch keeps the version of the published article ([doi:10.1093/braincomms/fcaf060](https://doi.org/10.1093/braincomms/fcaf060)). Results of both versions are not directly comparable.
+
+**[06_Analisis_tesis.R](./06_Analisis_tesis.R)**: runs the whole thesis analysis and writes tables and figures to `resultados_tesis/`. Run it with *Source* from the root of the repository. It needs `readxl`, `ggplot2` and `rstatix`. Comments and output are in Spanish.
+
+| | Article (`main`, scripts 01-05) | Thesis (script 06) |
+| --- | --- | --- |
+| Controls | 1,070 | 1,061 (nine without sample code excluded) |
+| Modelled event | Being a control / not having cancer | Having PD / having cancer |
+| Models | Stepwise selection (AIC) | Same model for the three genes, adjusted for age and sex |
+| Holm correction | Within each gene | Across the three genes |
+
+`Datasets/iPD_DB.xlsx` differs from `main` in one value: the *HTT* category of Excel row 835 was coded as normal and is now intermediate, as its length indicates.
+
+**Not published here**: the centre of each participant (`centros.csv`), to protect their identity. Without it the script skips the analyses by centre, so table T6 and figure F5 are included but cannot be regenerated from this repository. The tables with row-level or small-group data (S1, S7 and S8) are not included either.
+
+Results were generated with R 4.3.3 (see `resultados_tesis/sessionInfo.txt`).
