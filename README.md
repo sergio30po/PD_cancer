@@ -33,6 +33,8 @@ This branch adds the analysis of the doctoral thesis. The `main` branch keeps th
 - The *HTT* genotype and sex of the patients from one collaborating centre were assigned to other samples of the same centre by a change of row order. They now follow the database of the group's 2022 study of synucleinopathies, which agrees with the six available electropherograms; the later version agreed with two. The restored sex also agrees with a version of the database saved by the centre in May 2021. Values change in 70 patients. *ATXN1* and *ATXN2* are unchanged: only one version exists and no sign of the same shift was found, but they have not been checked against electropherograms.
 - One patient (Excel row 817) was coded as having cancer, but the clinical record only listed non-malignant conditions. The patient now counts as not having cancer: 179 patients with cancer and 811 without it.
 
+`Datasets/Control_DB.xlsx` differs from `main` in one typo: the *HTT* text of Excel row 400 is 16.18, not 16.16. The allele columns were already right, so no result changes.
+
 After these corrections the conclusions of the thesis models are the same: no gene is associated with cancer after Holm correction. Before it, the p value of the overall *ATXN2* test for cancer changes from 0.046 to 0.051, and that of *ATXN1* from 0.15 to 0.083.
 
 **Not published here**: the centre of each participant (`centros.csv`), to protect their identity. Without it the script skips the analyses by centre, so table T6 and figure F5 are included but cannot be regenerated from this repository. The tables with row-level or small-group data (S1, S7 and S8) are not included either.
