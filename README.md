@@ -27,7 +27,12 @@ This branch adds the analysis of the doctoral thesis. The `main` branch keeps th
 | Models | Stepwise selection (AIC) | Same model for the three genes, adjusted for age and sex |
 | Holm correction | Within each gene | Across the three genes |
 
-`Datasets/iPD_DB.xlsx` differs from `main` in one value: the *HTT* category of Excel row 835 was coded as normal and is now intermediate, as its length indicates.
+`Datasets/iPD_DB.xlsx` differs from `main` in two corrections:
+
+- The *HTT* category of Excel row 835 was coded as normal and is now intermediate, as its length indicates.
+- The *HTT* genotype and sex of the patients from one collaborating centre were assigned to other samples of the same centre by a change of row order. They now follow the genotyping database of 2021, which agrees with the six available electropherograms; the later version agreed with two. Values change in 70 patients. *ATXN1* and *ATXN2* are unchanged: only one version exists and no sign of the same shift was found, but they have not been checked against electropherograms.
+
+After the second correction the conclusions of the thesis models are the same. Before Holm correction, the p value of the overall *ATXN2* test for cancer changes from 0.046 to 0.053; it was already not significant after it.
 
 **Not published here**: the centre of each participant (`centros.csv`), to protect their identity. Without it the script skips the analyses by centre, so table T6 and figure F5 are included but cannot be regenerated from this repository. The tables with row-level or small-group data (S1, S7 and S8) are not included either.
 
